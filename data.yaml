@@ -8,7 +8,7 @@
 
 version: 0.3.1
 last_updated: 2026-11-07
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 
 categories:
   - id: protocol-bridges
@@ -88,7 +88,7 @@ projects:
     open_source: true
     license: MIT
     stars: 36
-    pushed: 2026-11-20
+    pushed: 2026-11-25
     archived: false
     tags: [opc-ua, mcp, python, nodejs, read-only-default, recommended]
     summary_en: "Python and Node OPC UA MCP behind one tool contract. PyPI + npm, CI, .mcpb bundle, bundled plant simulator. Read-only by default; writes need a control profile, an authenticated server, allowlisted targets and are audited."
@@ -99,7 +99,7 @@ projects:
     url: "https://github.com/kukapay/opcua-mcp"
     open_source: true
     license: MIT
-    stars: 32
+    stars: 31
     pushed: 2025-10-29
     archived: false
     tags: [opc-ua, mcp, educational]
@@ -134,7 +134,7 @@ projects:
     open_source: true
     license: AGPL-3.0
     stars: 19
-    pushed: 2026-11-23
+    pushed: 2026-11-30
     archived: false
     tags: [opc-ua, mcp, i3x, rest]
     verdict_en: "Turns any OPC UA server into an i3X-compliant REST and MCP API. From a known OPC UA community contributor."
@@ -176,7 +176,7 @@ projects:
     url: "https://github.com/kukapay/modbus-mcp"
     open_source: true
     license: MIT
-    stars: 26
+    stars: 25
     pushed: 2025-05-12
     archived: false
     tags: [modbus, mcp]
@@ -187,7 +187,7 @@ projects:
     url: "https://github.com/IndustriAgents/IndustriConnect"
     open_source: true
     license: MIT
-    stars: 13
+    stars: 14
     pushed: 2026-11-20
     archived: false
     tags: [modbus, multi-protocol, mcp, typescript]
@@ -211,8 +211,8 @@ projects:
     url: "https://github.com/ezhuk/mqtt-mcp"
     open_source: true
     license: MIT
-    stars: 25
-    pushed: 2026-11-12
+    stars: 26
+    pushed: 2026-11-30
     archived: false
     tags: [mqtt, mcp]
 
@@ -288,7 +288,7 @@ projects:
     url: "https://github.com/Nodeblue-AI/ignition-mcp-server"
     open_source: true
     license: MIT
-    stars: 14
+    stars: 16
     pushed: 2026-09-24
     archived: false
     tags: [ignition, mcp, scada]
@@ -298,7 +298,7 @@ projects:
     url: "https://github.com/Nodeblue-AI/bridge-mcp-server"
     open_source: true
     license: MIT
-    stars: 10
+    stars: 11
     pushed: 2026-09-24
     archived: false
     tags: [ignition, mcp, correlation]
@@ -332,8 +332,8 @@ projects:
     url: "https://github.com/industrial-aiops/industrial-aiops"
     open_source: true
     license: MIT
-    stars: 14
-    pushed: 2026-11-22
+    stars: 15
+    pushed: 2026-11-25
     archived: false
     also_in: [guardrails, predictive-maintenance, research-standards]
     tags: [multi-protocol, opc-ua, modbus, s7, ethernet-ip, bacnet, sparkplug, secs-gem, governance, isa-18.2, read-first]
@@ -345,7 +345,7 @@ projects:
     url: "https://github.com/industrial-aiops/industrial-aiops-energy"
     open_source: true
     license: MIT
-    stars: 3
+    stars: 4
     pushed: 2026-11-14
     archived: false
     tags: [iec-104, dnp3, iec-61850, substation, read-only]
@@ -356,7 +356,7 @@ projects:
     url: "https://github.com/lwsinclair/IoT-Edge-MCP-Server"
     open_source: true
     license: MIT
-    stars: 5
+    stars: 4
     pushed: 2025-11-14
     archived: false
     tags: [mqtt, scada, plc, mcp]
@@ -366,7 +366,7 @@ projects:
     url: "https://github.com/cadugrillo/s7-mcp-bridge"
     open_source: true
     license: MIT
-    stars: 28
+    stars: 27
     pushed: 2026-03-20
     archived: false
     tags: [s7, siemens, mcp, typescript]
@@ -378,8 +378,8 @@ projects:
     url: "https://github.com/Arienax/gxworks-agent"
     open_source: true
     license: Apache-2.0
-    stars: 39
-    pushed: 2026-11-17
+    stars: 52
+    pushed: 2026-11-28
     archived: false
     also_in: [chinese-ecosystem]
     tags: [mitsubishi, gx-works, plc-programming, mcp]
@@ -414,7 +414,7 @@ projects:
     url: "https://github.com/meta-llama/PurpleLlama"
     open_source: true
     license: null
-    stars: 4492
+    stars: 4499
     pushed: 2026-11-20
     archived: false
     paper: "2505.03574"
@@ -426,8 +426,8 @@ projects:
     url: "https://github.com/NVIDIA-NeMo/Guardrails"
     open_source: true
     license: null
-    stars: 7558
-    pushed: 2026-11-19
+    stars: 7614
+    pushed: 2026-11-27
     archived: false
     tags: [guardrails, general-purpose, colang]
     verdict_en: "Five rail types, Colang policy language, plausibly extensible to industrial rules. Moved from NVIDIA/NeMo-Guardrails — v0.1 of this file had the stale path."
@@ -450,7 +450,7 @@ projects:
     url: "https://github.com/sint-ai/sint-protocol"
     open_source: true
     license: Apache-2.0
-    stars: 16
+    stars: 15
     pushed: 2026-11-14
     archived: false
     tags: [runtime-governance, mcp, robotics]
@@ -461,7 +461,7 @@ projects:
     url: "https://github.com/protectai/llm-guard"
     open_source: true
     license: MIT
-    stars: 3223
+    stars: 3225
     pushed: 2026-07-08
     archived: true
     tags: [guardrails, general-purpose, archived]
@@ -473,8 +473,8 @@ projects:
     url: "https://github.com/IBM/AssetOpsBench"
     open_source: true
     license: null
-    stars: 2483
-    pushed: 2026-11-21
+    stars: 2539
+    pushed: 2026-11-30
     archived: false
     paper: "2506.03828"
     also_in: [predictive-maintenance]
@@ -486,7 +486,7 @@ projects:
     url: "https://github.com/amazon-science/SOP-Bench"
     open_source: true
     license: null
-    stars: 48
+    stars: 49
     pushed: 2026-08-27
     archived: false
     paper: "2506.08119"
@@ -498,7 +498,7 @@ projects:
     url: "https://github.com/Leezekun/SOPBench"
     open_source: true
     license: null
-    stars: 27
+    stars: 29
     pushed: 2026-09-13
     archived: false
     tags: [benchmark, sop]
@@ -510,7 +510,7 @@ projects:
     url: "https://github.com/ccreinartz11/pytep"
     open_source: true
     license: null
-    stars: 46
+    stars: 47
     pushed: 2022-01-09
     archived: false
     tags: [simulator, chemical, tennessee-eastman, python, recommended]
@@ -521,7 +521,7 @@ projects:
     url: "https://github.com/camaramm/tennessee-eastman-profBraatz"
     open_source: true
     license: null
-    stars: 193
+    stars: 194
     pushed: 2022-05-30
     archived: false
     tags: [simulator, chemical, tennessee-eastman, fortran]
@@ -531,7 +531,7 @@ projects:
     url: "https://github.com/jkitchin/tennessee-eastman-profbraatz"
     open_source: true
     license: null
-    stars: 33
+    stars: 34
     pushed: 2025-12-12
     archived: false
     tags: [simulator, chemical, tennessee-eastman, fortran, f2py]
@@ -610,8 +610,8 @@ projects:
     url: "https://github.com/LGDiMaggio/predictive-maintenance-mcp"
     open_source: true
     license: MIT
-    stars: 118
-    pushed: 2026-11-23
+    stars: 121
+    pushed: 2026-11-30
     archived: false
     doi: "10.5281/zenodo.17611542"
     tags: [predictive-maintenance, vibration, condition-monitoring, iso-20816, mcp, recommended]
@@ -660,8 +660,8 @@ projects:
     url: "https://github.com/stanfordnlp/dspy"
     open_source: true
     license: MIT
-    stars: 39196
-    pushed: 2026-11-21
+    stars: 39323
+    pushed: 2026-11-29
     archived: false
     tags: [prompt-optimization]
     verdict_en: "Compilable-prompt framework. Relevant for evals-heavy industrial workflows. v0.2 said '~35k stars'."
@@ -671,8 +671,8 @@ projects:
     url: "https://github.com/topoteretes/cognee"
     open_source: true
     license: Apache-2.0
-    stars: 33511
-    pushed: 2026-11-23
+    stars: 33750
+    pushed: 2026-11-30
     archived: false
     tags: [knowledge-graph]
     verdict_en: "Knowledge-graph layer. Useful for grounding agents in regulations, SOPs and P&IDs."
@@ -682,8 +682,8 @@ projects:
     url: "https://github.com/e2b-dev/E2B"
     open_source: true
     license: Apache-2.0
-    stars: 14982
-    pushed: 2026-11-23
+    stars: 15076
+    pushed: 2026-11-30
     archived: false
     tags: [sandbox]
     verdict_en: "Sandboxed code execution. Conceptually related to shadow-mode for OT agents."
@@ -693,7 +693,7 @@ projects:
     url: "https://github.com/AgentOps-AI/agentops"
     open_source: true
     license: MIT
-    stars: 5972
+    stars: 5977
     pushed: 2026-06-25
     archived: false
     tags: [observability, evals]
@@ -704,8 +704,8 @@ projects:
     url: "https://github.com/pnoker/iot-dc3"
     open_source: true
     license: null
-    stars: 1276
-    pushed: 2026-11-11
+    stars: 1265
+    pushed: 2026-11-28
     archived: false
     tags: [iiot-platform, java]
     verdict_en: "Open-source IIoT platform repositioned around connecting physical devices to AI. Largest industrial-adjacent codebase in this list."
@@ -715,8 +715,8 @@ projects:
     url: "https://github.com/anviod/edgeCore"
     open_source: true
     license: null
-    stars: 138
-    pushed: 2026-11-16
+    stars: 139
+    pushed: 2026-11-23
     archived: false
     tags: [industrial-edge, go]
 
@@ -747,8 +747,8 @@ projects:
     url: "https://github.com/akya-dev/AyMON"
     open_source: true
     license: null
-    stars: 14
-    pushed: 2026-11-22
+    stars: 15
+    pushed: 2026-11-30
     archived: false
     tags: [scada, iiot, monitoring]
 
